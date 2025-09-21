@@ -80,8 +80,6 @@ test('Hotel booking flow', async ({ page }) => {
 
   // 9. Verify displayed dates match chosen dates
   const confirmedDates = await page.locator('.text-center.pt-2').innerText();
-  //const startDateText = await startDay.innerText();
-  //const endDateText = await endDay.innerText();
 
   expect(confirmedDates).toContain(startDay);
   expect(confirmedDates).toContain(endDay);
